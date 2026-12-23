@@ -40,10 +40,10 @@ Record your plan here before editing code.
 
 ## Test plan
 
-Record the commands you run and what each failure means.
-
-- Data-tier command: `npm run test:data --prefix octofit-tracker/backend`
-- API command: `npm run test:api --prefix octofit-tracker/backend`
-- Frontend command: `npm test --prefix octofit-tracker/frontend`
-- Backend build command: `npm run build --prefix octofit-tracker/backend`
-- Frontend build command: `npm run build --prefix octofit-tracker/frontend`
+| Command | Result | What a failure indicates |
+| --- | --- | --- |
+| `npm run test:data --prefix octofit-tracker/backend` | Passed (5 tests) | Model validation, relationships, or idempotent seed behavior is broken. |
+| `npm run test:api --prefix octofit-tracker/backend` | Passed (4 tests) | An API response, input validation rule, ranking, or workout recommendation violates its contract. |
+| `npm test --prefix octofit-tracker/frontend` | Passed (15 tests) | A capability view is missing API data, accessible loading/error feedback, or a meaningful empty state. |
+| `npm run build --prefix octofit-tracker/backend` | Passed | Backend TypeScript has a type or compilation error. |
+| `npm run build --prefix octofit-tracker/frontend` | Passed | Frontend TypeScript or Vite production bundling has an error. |
